@@ -97,7 +97,7 @@ def remove_admin_db(uid: int) -> bool:
     ADMIN_ADD_ID,
     # Broadcast
     BROADCAST_MSG, BROADCAST_CONFIRM,
-) = range(15)
+) = range(18)
 
 # ═══════════════════════════════════════════════════════════
 #  🏠 /START
